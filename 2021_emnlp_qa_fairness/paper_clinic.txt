@@ -1,0 +1,12 @@
+
+How the distribution in QA datasets is skewed in terms of demographics.  Observing distribution, does this explain accuracy of SoTA models.  
+
+More discussion on lack of evidence, 
+
+Has anyone looked at this for QA
+Answer: no
+
+Why aren't there differences?
+Answer: not enough data
+
+Are obvious things positive features?
